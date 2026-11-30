@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw data stays local (download instructions are in the README)
+data/raw/*
+!data/raw/.gitkeep
+
+# Local database files
+*.duckdb
+*.db
